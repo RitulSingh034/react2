@@ -1,11 +1,15 @@
 import React from 'react'
 import ComosNavLink from './component/ComosNavLink'
+import CosmosRoute from './component/CosmosRoute'
+import { BrowserRouter } from 'react-router-dom'
 
 const App = () => {
   return (
     <div>
-      app
+      
       <ComosNavLink> </ComosNavLink>
+      <CosmosRoute></CosmosRoute>
+      
     </div>
   )
 }

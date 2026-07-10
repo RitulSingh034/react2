@@ -2,9 +2,7 @@ import React from 'react'
 
 const ReadSpecificSchool = () => {
   return (
-    <div>
-      
-    </div>
+   <div> <h2>Read Specific School</h2></div>
   )
 }
 
